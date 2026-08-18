@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+<!--EXTERNAL CSS-->
+    <link rel="stylesheet" href="css-folder/style.css">
+    
+    <!--FONT AWESOME CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+      
+    <!--GOOGLE FONTS-->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!--HEADER-->
+    <header>
+        <div class="logo">
+         <img src="images/logo.webp" alt="">
+     </div>
+    
+    
+<!-- MOBILE MENU BUTTON -->
+<button class="menu-toggle" id="menuToggle">
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+<!-- NAVIGATION -->
+<nav id="mainNav">
+    <a href="index-page.html">HOME</a>
+    <a href="services-page.html">SERVICE</a>
+    <a href="about-page.html">ABOUT</a>
+    <a href="contact-page.html">CONTACT US</a>
+</nav>
+
+
+    <div class="header-icon">
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-square-instagram"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-square-linkedin"></i>
+    <i class="fa-solid fa-magnifying-glass"></i></a>
+    </div>
+</header>
+    
+
+
+
+<!-- Page Title -->
+<section class="contact-title">
+    <h1>CONTACT US</h1>
+</section>
+
+<!-- Contact Section -->
+
+<section class="contact-container">
+
+    <!-- Form -->
+    <div class="contact-form">
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Subject" required>
+
+            <textarea placeholder="Message" rows="6" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Map -->
+    <div class="contact-map">
+        <img src="images/map.webp" alt="Map Placeholder">
+    </div>
+
+</section>
+
+<!-- Contact Details -->
+<section class="contact-info">
+    <div>
+        <h3>Address</h3>
+        <p>Karachi, Pakistan</p>
+    </div>
+
+    <div>
+        <h3>Phone</h3>
+        <p>+92 300 0000000</p>
+    </div>
+
+    <div>
+        <h3>Email</h3>
+        <p>info@creativetechnology.com</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-logo">Creative Technology</div>
+
+    <div class="footer-text">
+        © 2026 All Rights Reserved
+    </div>
+
+    <div class="footer-icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-square-linkedin"></i>
+    </div>
+</footer>
+
+
+
+
+
+<script>
+
+    /* ================= MOBILE NAVBAR ================= */
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", function () {
+        mainNav.classList.toggle("active");
+    });
+
+
+    /* ================= SIDEBAR TOGGLE ================= */
+
+    const sidebarToggle = document.getElementById("sidebarToggle");
+    const sidebarList = document.getElementById("sidebarList");
+
+    sidebarToggle.addEventListener("click", function () {
+        sidebarList.classList.toggle("active");
+        sidebarToggle.classList.toggle("active");
+    });
+
+</script>
+</body>
+</html>
